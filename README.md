@@ -1,5 +1,7 @@
 # Awesome Free Seller Tools
 
+**English** | [简体中文](README.zh-CN.md) | [Français](README.fr.md) | [Deutsch](README.de.md)
+
 Free tools for indie sellers and cross-border ecommerce operators: verified free tiers, hard limits, concrete workflow notes, and the pitfalls that show up when you run a small store.
 
 Curated by [IndieSellerStack](https://indiesellerstack.com). This list focuses on tools that can cover a storefront or landing page, funnels and email, print-on-demand, market data, analytics, and search work at a $0 software budget. "Free" here means a $0 software tier, not $0 total cost—domains, hosting, shipping, payment fees, ads, and overages are still real money. Useful whether you run Shopify, WooCommerce, or a static storefront.
