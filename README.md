@@ -21,6 +21,7 @@ Curated by [IndieSellerStack](https://indiesellerstack.com). This list focuses o
 - [Analytics & Search Performance](#analytics--search-performance)
 - [SEO & Keyword Research](#seo--keyword-research)
 - [Free Infrastructure & Back-Office](#free-infrastructure--back-office)
+- [Validation notes (not free tools)](#validation-notes-not-free-tools)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -341,6 +342,22 @@ Curated by [IndieSellerStack](https://indiesellerstack.com). This list focuses o
 **Hands-on:** Untested by us — official pricing verified 2026-12-26.
 
 **Links:** [Bitwarden pricing](https://bitwarden.com/pricing/)
+
+## Validation notes (not free tools)
+
+The free-tools list above stays free-only. This section records paid validation experiments; inclusion here is not a recommendation, rating, or affiliate placement.
+
+### Reddit Lead Desk — validation (not free)
+
+**What it tests:** A compliance-first workflow for independent sellers: discover public Reddit buying-intent threads, score relevance, and draft replies that the user reviews and posts manually. No auto-posting, commenting, voting, bulk DMs, or Reddit credentials.
+
+**Status (checked 2026-12-28):** 14-day demand validation, 2026-12-28 to 2027-01-11. The automated product is not built; the first five requests are manual concierge reports. Commercial launch depends on Reddit's written approval or a separately licensed data provider.
+
+**Price under validation:** $49/month hypothesis. The only live paid action is a one-time $49 refundable pilot deposit through the existing Stripe account; it is not a subscription and is refunded if the gate is not met.
+
+**Hands-on:** Validation in progress — manual concierge only; no automated product claim.
+
+**Links:** [Reddit Lead Desk validation page](https://reddit-lead-desk.indiesellerstack.com/?src=github)
 
 ## Contributing
 
