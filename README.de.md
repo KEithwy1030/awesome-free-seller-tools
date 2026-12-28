@@ -21,7 +21,6 @@ Zusammengestellt von [IndieSellerStack](https://indiesellerstack.com). Die Liste
 - [Analytics & Suchleistung](#analytics--suchleistung)
 - [SEO & Keyword-Recherche](#seo--keyword-recherche)
 - [Kostenlose Infrastruktur & Back-Office](#kostenlose-infrastruktur--back-office)
-- [Validierungsnotizen (keine kostenlosen Tools)](#validierungsnotizen-keine-kostenlosen-tools)
 - [Mitwirken](#mitwirken)
 - [Lizenz](#lizenz)
 
@@ -342,22 +341,6 @@ Zusammengestellt von [IndieSellerStack](https://indiesellerstack.com). Die Liste
 **Praxis:** Untested by us – offizielle Preise am 2026-12-26 geprüft.
 
 **Links:** [Bitwarden-Preise](https://bitwarden.com/pricing/)
-
-## Validierungsnotizen (keine kostenlosen Tools)
-
-Die Liste oben bleibt kostenlosen Tools vorbehalten. Dieser Abschnitt dokumentiert bezahlte Validierungstests; die Nennung ist keine Empfehlung, Bewertung oder bezahlte Platzierung.
-
-### Reddit Lead Desk — Validierung (nicht kostenlos)
-
-**Was getestet wird:** Ein regelkonformer Workflow für unabhängige Verkäufer: öffentliche Reddit-Threads mit Kaufabsicht finden, Relevanz bewerten und Antwortentwürfe erstellen, die Nutzer selbst prüfen und manuell posten. Kein automatisches Posten, Kommentieren, Voten oder Massen-DMs; keine Reddit-Zugangsdaten.
-
-**Status (geprüft 2026-12-28):** 14-tägige Bedarfsvalidierung, 2026-12-28 bis 2027-01-11. Das automatisierte Produkt ist nicht gebaut; die ersten fünf Anfragen erhalten manuelle Concierge-Berichte. Ein kommerzieller Start hängt von Reddits schriftlicher Genehmigung oder einem lizenzierten Datenanbieter ab.
-
-**Preis in der Validierung:** 49 $/Monat als Hypothese. Einzige aktive Zahlung ist eine einmalige, vollständig erstattbare Pilotkaution von 49 $ über das bestehende Stripe-Konto; kein Abonnement, Rückerstattung bei verfehltem Schwellenwert.
-
-**Praxisstatus:** Validierung läuft — nur manueller Concierge; keine Behauptung eines fertigen automatisierten Produkts.
-
-**Links:** [Reddit Lead Desk Validierungsseite](https://reddit-lead-desk.indiesellerstack.com/?src=github)
 
 ## Mitwirken
 

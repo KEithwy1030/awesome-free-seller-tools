@@ -21,7 +21,6 @@ Compilé par [IndieSellerStack](https://indiesellerstack.com). Cette liste se co
 - [Analytics & performance de recherche](#analytics--performance-de-recherche)
 - [SEO & recherche de mots-clés](#seo--recherche-de-mots-clés)
 - [Infrastructure gratuite & back-office](#infrastructure-gratuite--back-office)
-- [Notes de validation (outils non gratuits)](#notes-de-validation-outils-non-gratuits)
 - [Contribuer](#contribuer)
 - [Licence](#licence)
 
@@ -342,22 +341,6 @@ Compilé par [IndieSellerStack](https://indiesellerstack.com). Cette liste se co
 **Pratique :** Untested by us — tarifs officiels vérifiés le 2026-12-26.
 
 **Liens :** [Tarifs Bitwarden](https://bitwarden.com/pricing/)
-
-## Notes de validation (outils non gratuits)
-
-La liste ci-dessus reste réservée aux outils gratuits. Cette section documente des expériences payantes en cours de validation ; leur présence n'est ni une recommandation, ni une note, ni un placement affilié.
-
-### Reddit Lead Desk — validation (non gratuit)
-
-**Ce qui est testé :** Un flux conforme pour vendeurs indépendants : repérer les fils Reddit publics à intention d'achat, évaluer la pertinence et préparer des brouillons que l'utilisateur relit et publie lui-même. Aucune publication, réponse, vote ou DM automatisé, et aucun identifiant Reddit demandé.
-
-**Statut (vérifié le 2026-12-28) :** Validation de la demande sur 14 jours, du 2026-12-28 au 2027-01-11. Le produit automatisé n'est pas développé ; les cinq premières demandes reçoivent un rapport concierge manuel. Le lancement commercial dépend de l'accord écrit de Reddit ou d'un fournisseur de données licencié.
-
-**Prix en validation :** Hypothèse de 49 $/mois. Seule action payante active : un dépôt pilote unique et remboursable de 49 $ via le compte Stripe existant ; ce n'est pas un abonnement et il est remboursé si le seuil n'est pas atteint.
-
-**Expérience réelle :** Validation en cours — concierge manuel uniquement ; aucune revendication de produit automatisé.
-
-**Liens :** [Page de validation Reddit Lead Desk](https://reddit-lead-desk.indiesellerstack.com/?src=github)
 
 ## Contribuer
 
